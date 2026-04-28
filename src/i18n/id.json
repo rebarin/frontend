@@ -1,0 +1,69 @@
+{
+  "title": "Masuk Akun",
+  "subtitle": "Selamat datang kembali",
+
+  "identity": "Email atau No Handphone",
+  "password": "Password",
+  "login": "Masuk",
+  "forgot": "Lupa Password?",
+
+  "admin": {
+    "title": "Halaman Admin",
+    "loginLabel": "Login",
+    "addUser": "Tambah User Baru",
+    "addBusiness": "Tambah Data Usaha Baru",
+    "accountManage": "Kelola Akun Pengguna",
+    "accountTitle": "Manajemen Akun",
+    "edit": "Edit",
+    "delete": "Hapus",
+    "resetPassword": "Reset Password",
+    "confirmDelete": "Yakin ingin menonaktifkan user ini?",
+    "deleteSuccess": "User berhasil dinonaktifkan",
+    "deleteFailed": "Gagal menghapus user",
+    "empty": "Tidak ada data user",
+    "table": {
+      "name": "Nama",
+      "username": "Username",
+      "email": "Email",
+      "role": "Role",
+      "access": "Akses",
+      "action": "Aksi"
+    }
+  },
+
+  "manage": {
+    "title": "Halaman Manajemen",
+    "loginLabel": "Login",
+    "noBusiness": "Tidak ada data usaha"
+  },
+
+  "user": {
+    "addTitle": "Tambah User",
+    "editTitle": "Edit User",
+    "firstName": "Nama Depan",
+    "lastName": "Nama Belakang",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "role": "Role",
+    "access": "Akses ke Data (Usaha)",
+    "selectBusiness": "Pilih Usaha",
+    "created": "User berhasil dibuat",
+    "updated": "User berhasil diperbarui",
+    "notFound": "User tidak ditemukan"
+  },
+
+  "common": {
+    "logout": "Keluar",
+    "loading": "Memuat...",
+    "back": "Kembali",
+    "create": "Buat",
+    "update": "Perbarui",
+    "failed": "Gagal"
+  },
+
+  "validation": {
+    "identity": "Email atau No Handphone harus diisi",
+    "password": "Password harus diisi"
+  }
+}

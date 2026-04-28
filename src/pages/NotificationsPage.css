@@ -1,0 +1,150 @@
+/* ========================================
+   NOTIFICATIONS PAGE
+======================================== */
+
+.notif-top-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.mark-all-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #1a2236;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mark-all-btn:hover {
+  background: #2a3550;
+}
+
+.mark-all-icon {
+  font-size: 16px;
+}
+
+/* CONTAINER */
+.notif-container {
+  background: #c8ced8;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* HEADER */
+.notif-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+.notif-list-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a2236;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notif-unread-badge {
+  background: #ef4444;
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* FILTER */
+.notif-filter-group {
+  display: flex;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.notif-filter-btn {
+  border: none;
+  background: transparent;
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.notif-filter-btn.active {
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+}
+
+.notif-filter-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* LIST */
+.notif-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.notif-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.notif-item:last-child {
+  border-bottom: none;
+}
+
+.notif-item:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.notif-item.unread {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.notif-item.unread:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.notif-avatar {
+  flex-shrink: 0;
+}
+
+.notif-content {
+  flex: 1;
+}
+
+.notif-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a2236;
+}
+
+.notif-message {
+  font-size: 13px;
+  color: #4a5568;
+  margin-top: 2px;
+}
+
+.notif-empty {
+  padding: 40px;
+  text-align: center;
+  color: #7a8599;
+}

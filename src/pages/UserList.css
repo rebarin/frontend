@@ -1,0 +1,232 @@
+/* ========================================
+   USER LIST PAGE
+======================================== */
+
+.user-filter-bar {
+  margin-bottom: 20px;
+}
+
+.user-filter-tabs {
+  display: inline-flex;
+  background: #dde2ea;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.user-filter-tab {
+  border: none;
+  background: transparent;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #4a5568;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 20px;
+}
+
+.user-filter-tab.active {
+  background: #5b8af5;
+  color: #fff;
+}
+
+.user-filter-tab:hover:not(.active) {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* TABLE CONTAINER */
+.user-table-container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.user-table-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+.user-search-wrapper {
+  position: relative;
+}
+
+.user-search-input {
+  padding: 8px 36px 8px 14px;
+  border: 1px solid #dde2ea;
+  border-radius: 20px;
+  font-size: 13px;
+  width: 200px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.user-search-input:focus {
+  border-color: #5b8af5;
+}
+
+.user-search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  pointer-events: none;
+}
+
+/* TABLE */
+.user-tbl {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-tbl th {
+  text-align: left;
+  padding: 12px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a2236;
+  border-bottom: 2px solid #edf1f7;
+}
+
+.user-tbl td {
+  padding: 14px 20px;
+  font-size: 13px;
+  color: #4a5568;
+  border-bottom: 1px solid #f0f3f7;
+}
+
+.user-tbl tbody tr:hover {
+  background: #f8fafc;
+}
+
+.tbl-empty {
+  text-align: center;
+  color: #7a8599;
+  padding: 40px 20px !important;
+}
+
+/* NAME CELL */
+.user-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-name-avatar {
+  flex-shrink: 0;
+}
+
+.user-avatar-img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #edf1f7;
+}
+
+.user-name-text {
+  font-weight: 600;
+  color: #1a2236;
+  font-size: 13px;
+}
+
+.user-email-text {
+  font-size: 11px;
+  color: #7a8599;
+  margin-top: 1px;
+}
+
+/* ========================================
+   STATUS BADGE (display only)
+======================================== */
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background: #4ade80;
+  color: #fff;
+}
+
+.status-badge.inactive {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* ========================================
+   ACTION BUTTONS
+======================================== */
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Icon buttons (edit & delete) */
+.icon-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 6px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.icon-btn:hover {
+  background: #edf1f7;
+  transform: scale(1.1);
+}
+
+.icon-btn.delete:hover {
+  background: #fee2e2;
+}
+
+/* ========================================
+   TOGGLE BUTTON (Aktif / Nonaktif)
+   Sits between edit and delete
+======================================== */
+
+.toggle-btn {
+  border: none;
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+/* "Nonaktif" button — shown when user IS active (action = deactivate) */
+.toggle-btn.deactivate {
+  background: #ef4444;
+  color: #fff;
+}
+
+.toggle-btn.deactivate:hover {
+  background: #dc2626;
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+  transform: translateY(-1px);
+}
+
+/* "Aktif" button — shown when user is NOT active (action = activate) */
+.toggle-btn.activate {
+  background: #22c55e;
+  color: #fff;
+}
+
+.toggle-btn.activate:hover {
+  background: #16a34a;
+  box-shadow: 0 2px 8px rgba(34, 197, 94, 0.3);
+  transform: translateY(-1px);
+}

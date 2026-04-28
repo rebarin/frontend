@@ -1,0 +1,332 @@
+/* ========================================
+   MEREK BARANG PAGE
+======================================== */
+
+.merek-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========================================
+   SUB-TAB BAR
+======================================== */
+
+.merek-subtab-bar {
+  display: flex;
+  align-items: flex-end;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  padding: 0;
+  min-height: 32px;
+}
+
+.merek-subtab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #555;
+  background: #e4e4e4;
+  border: 1px solid #d0d0d0;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.12s ease;
+  margin-right: -1px;
+}
+
+.merek-subtab:hover {
+  background: #eaeaea;
+}
+
+.merek-subtab.active {
+  background: #ffffff;
+  color: #1a2236;
+  font-weight: 600;
+  border-color: #ccc;
+}
+
+.merek-subtab.active-form {
+  background: #ffffff;
+  color: #1a2236;
+  font-weight: 600;
+  border-color: #ccc;
+  border-top: 2px solid #e91e63;
+}
+
+.merek-subtab-close {
+  font-size: 11px;
+  color: #999;
+  cursor: pointer;
+  padding: 0 2px;
+  border-radius: 3px;
+  transition: all 0.12s;
+}
+
+.merek-subtab-close:hover {
+  background: #ff4444;
+  color: #fff;
+}
+
+/* ========================================
+   TOOLBAR
+======================================== */
+
+.merek-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: #fafafa;
+  border-bottom: 1px solid #eee;
+}
+
+.merek-toolbar-left {
+  display: flex;
+  gap: 6px;
+}
+
+.merek-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.merek-btn-add {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.merek-btn-add:hover {
+  background: #16a34a;
+}
+
+.merek-btn-refresh {
+  background: #f0f0f0;
+  border: 1px solid #d0d0d0;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.merek-btn-refresh:hover {
+  background: #e0e0e0;
+}
+
+/* Search */
+.merek-search-wrapper {
+  position: relative;
+}
+
+.merek-search-input {
+  padding: 6px 30px 6px 10px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  font-size: 13px;
+  width: 180px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.merek-search-input:focus {
+  border-color: #5b8af5;
+}
+
+.merek-search-icon {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.merek-count {
+  background: #f0f0f0;
+  border: 1px solid #d0d0d0;
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #555;
+  min-width: 28px;
+  text-align: center;
+}
+
+/* ========================================
+   TABLE
+======================================== */
+
+.merek-list {
+  flex: 1;
+  overflow: auto;
+}
+
+.merek-tbl {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.merek-tbl thead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.merek-tbl th {
+  background: #6b7280;
+  color: #ffffff;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  border-bottom: 2px solid #4b5563;
+  user-select: none;
+}
+
+.merek-tbl td {
+  padding: 10px 16px;
+  font-size: 13px;
+  color: #374151;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.merek-tbl tbody tr:hover {
+  background: #f8fafc;
+}
+
+.merek-tbl-empty {
+  text-align: center;
+  color: #9ca3af;
+  padding: 40px 16px !important;
+  font-size: 14px;
+}
+
+.merek-tbl-num {
+  color: #9ca3af;
+  text-align: center;
+}
+
+/* Actions */
+.merek-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.merek-btn-edit,
+.merek-btn-delete {
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+
+.merek-btn-edit:hover {
+  background: #e0f2fe;
+}
+
+.merek-btn-delete:hover {
+  background: #fee2e2;
+}
+
+/* ========================================
+   FORM VIEW
+======================================== */
+
+.merek-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.merek-form-section {
+  flex: 1;
+  padding: 20px 24px;
+}
+
+.merek-form-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a2236;
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.merek-form-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.merek-form-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  min-width: 60px;
+}
+
+.merek-required {
+  color: #e53e3e;
+}
+
+.merek-form-input {
+  flex: 1;
+  max-width: 400px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.merek-form-input:focus {
+  border-color: #5b8af5;
+  box-shadow: 0 0 0 2px rgba(91, 138, 245, 0.15);
+}
+
+/* Form Footer */
+.merek-form-footer {
+  padding: 12px 24px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.merek-btn-save {
+  background: #5b8af5;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.merek-btn-save:hover {
+  background: #4a7ae0;
+}
+
+.merek-btn-save:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}

@@ -1,0 +1,142 @@
+/* ========================================
+   PELANGGAN PAGE — Accurate Online Style
+======================================== */
+.plg-page { height: 100%; display: flex; flex-direction: column; }
+
+/* Sub-tab bar */
+.plg-subtab-bar { display: flex; align-items: flex-end; background: #f5f5f5; border-bottom: 1px solid #ddd; min-height: 32px; }
+.plg-subtab { display: flex; align-items: center; gap: 6px; padding: 6px 14px; font-size: 12px; font-weight: 500; color: #555; background: #e4e4e4; border: 1px solid #d0d0d0; border-bottom: none; border-radius: 6px 6px 0 0; cursor: pointer; white-space: nowrap; transition: all .12s; margin-right: -1px; }
+.plg-subtab:hover { background: #eaeaea; }
+.plg-subtab.active { background: #fff; color: #1a2236; font-weight: 600; border-color: #ccc; }
+.plg-subtab.active-form { background: #fff; color: #1a2236; font-weight: 600; border-color: #ccc; border-top: 2px solid #e91e63; }
+.plg-subtab-close { font-size: 11px; color: #999; cursor: pointer; padding: 0 2px; border-radius: 3px; transition: all .12s; }
+.plg-subtab-close:hover { background: #ff4444; color: #fff; }
+
+/* ========== FILTER BAR ========== */
+.plg-filter-bar { padding: 8px 12px; display: flex; gap: 8px; background: #fafafa; border-bottom: 1px solid #eee; }
+.plg-filter-group { display: flex; gap: 6px; align-items: center; }
+.plg-filter-select { padding: 4px 8px; border: 1px solid #d0d0d0; border-radius: 4px; font-size: 12px; background: #fff; }
+.plg-filter-btn { background: #5b8af5; color: #fff; border: none; padding: 4px 8px; border-radius: 4px; font-size: 12px; cursor: pointer; }
+
+/* ========== TOOLBAR ========== */
+.plg-toolbar { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; background: #fafafa; border-bottom: 1px solid #eee; }
+.plg-toolbar-left { display: flex; gap: 6px; }
+.plg-toolbar-right { display: flex; align-items: center; gap: 6px; }
+.plg-btn-add { background: #22c55e; color: #fff; border: none; padding: 5px 14px; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.plg-btn-add:hover { background: #16a34a; }
+.plg-btn-refresh { background: #f0f0f0; border: 1px solid #d0d0d0; padding: 5px 10px; border-radius: 4px; font-size: 14px; cursor: pointer; }
+.plg-toolbar-icon { background: #f0f0f0; border: 1px solid #d0d0d0; padding: 4px 8px; border-radius: 4px; font-size: 12px; cursor: pointer; }
+.plg-search-wrapper { position: relative; }
+.plg-search-input { padding: 5px 28px 5px 8px; border: 1px solid #d0d0d0; border-radius: 4px; font-size: 12px; width: 160px; }
+.plg-search-input:focus { border-color: #5b8af5; outline: none; }
+.plg-search-icon { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-size: 12px; pointer-events: none; }
+.plg-count { background: #f0f0f0; border: 1px solid #d0d0d0; padding: 4px 10px; border-radius: 4px; font-size: 12px; min-width: 24px; text-align: center; }
+
+/* ========== LIST TABLE ========== */
+.plg-list { flex: 1; overflow: auto; }
+.plg-tbl { width: 100%; border-collapse: collapse; }
+.plg-tbl thead { position: sticky; top: 0; z-index: 1; }
+.plg-tbl th { background: #6b7280; color: #fff; padding: 8px 12px; font-size: 12px; font-weight: 600; text-align: left; user-select: none; }
+.plg-tbl td { padding: 8px 12px; font-size: 12px; color: #374151; border-bottom: 1px solid #f0f0f0; }
+.plg-tbl tbody tr:hover { background: #f0f7ff; cursor: pointer; }
+.plg-tbl-empty { text-align: center; color: #9ca3af; padding: 40px 12px !important; }
+.plg-tbl-num { color: #9ca3af; text-align: center; }
+.plg-actions { display: flex; gap: 2px; }
+.plg-btn-edit, .plg-btn-delete { border: none; background: transparent; font-size: 14px; cursor: pointer; padding: 2px 4px; border-radius: 3px; }
+.plg-btn-edit:hover { background: #e0f2fe; }
+.plg-btn-delete:hover { background: #fee2e2; }
+
+/* ========== FORM VIEW ========== */
+.plg-form { flex: 1; display: flex; flex-direction: column; position: relative; }
+
+/* Form tabs */
+.plg-form-tabs { display: flex; border-bottom: 1px solid #ddd; background: #fafafa; }
+.plg-form-tab { padding: 8px 16px; font-size: 12px; font-weight: 500; color: #555; background: transparent; border: none; border-bottom: 2px solid transparent; cursor: pointer; transition: all .15s; }
+.plg-form-tab:hover { color: #1a2236; background: #f0f0f0; }
+.plg-form-tab.active { color: #1a2236; font-weight: 600; border-bottom-color: #1a2236; }
+
+/* Form body */
+.plg-form-body { flex: 1; padding: 16px 20px; overflow-y: auto; padding-right: 80px; }
+
+/* Two column layout */
+.plg-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+
+/* Section titles (colored, matching Accurate) */
+.plg-section-title { font-size: 14px; font-weight: 600; color: #0ea5e9; margin: 0 0 14px; padding-bottom: 6px; border-bottom: 1px solid #e5e7eb; }
+.plg-section-title-plain { font-size: 14px; font-weight: 600; color: #1a2236; margin: 0; }
+
+/* Form row */
+.plg-fr { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.plg-fl { font-size: 12px; font-weight: 500; color: #374151; min-width: 130px; padding-top: 6px; flex-shrink: 0; }
+.plg-req { color: #e53e3e; margin-left: 2px; }
+.plg-fv { flex: 1; }
+.plg-fv input, .plg-fv select, .plg-fv textarea { width: 100%; padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 3px; font-size: 12px; outline: none; box-sizing: border-box; }
+.plg-fv input:focus, .plg-fv select:focus, .plg-fv textarea:focus { border-color: #5b8af5; }
+.plg-full-input { width: 100%; padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 3px; font-size: 12px; outline: none; margin-bottom: 6px; box-sizing: border-box; }
+.plg-full-input:focus { border-color: #5b8af5; }
+
+/* Inline row */
+.plg-inline-row { display: flex; gap: 8px; margin-bottom: 6px; }
+.plg-inline-row input { flex: 1; padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 3px; font-size: 12px; outline: none; box-sizing: border-box; }
+.plg-inline-row input:focus { border-color: #5b8af5; }
+
+/* ID row with toggle */
+.plg-id-row { display: flex; align-items: center; gap: 10px; }
+.plg-id-row select { padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 3px; font-size: 12px; }
+
+/* Toggle switch */
+.plg-toggle { position: relative; display: inline-block; width: 36px; height: 20px; cursor: pointer; }
+.plg-toggle input { opacity: 0; width: 0; height: 0; }
+.plg-toggle-slider { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ccc; border-radius: 20px; transition: .3s; }
+.plg-toggle-slider::before { content: ""; position: absolute; height: 16px; width: 16px; left: 2px; bottom: 2px; background: #fff; border-radius: 50%; transition: .3s; }
+.plg-toggle input:checked + .plg-toggle-slider { background: #3b82f6; }
+.plg-toggle input:checked + .plg-toggle-slider::before { transform: translateX(16px); }
+
+/* Search field with icon */
+.plg-search-field { position: relative; }
+.plg-search-field input { width: 100%; padding: 6px 28px 6px 8px; border: 1px solid #d1d5db; border-radius: 3px; font-size: 12px; outline: none; box-sizing: border-box; }
+.plg-search-field input:focus { border-color: #5b8af5; }
+.plg-sf-icon { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font-size: 12px; color: #9ca3af; pointer-events: none; }
+
+/* Check & Radio */
+.plg-check-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #374151; cursor: pointer; margin-bottom: 6px; }
+.plg-check-item input[type="checkbox"] { margin: 0; }
+.plg-radio-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #374151; cursor: pointer; margin-bottom: 8px; }
+.plg-radio-item input[type="radio"] { margin: 0; }
+
+/* Indent block */
+.plg-indent { padding-left: 24px; margin-bottom: 12px; }
+.plg-inline-num { width: 60px; padding: 4px 6px; border: 1px solid #d1d5db; border-radius: 3px; font-size: 12px; text-align: center; margin: 0 6px; }
+.plg-currency-input { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; }
+.plg-currency-input input { width: 120px; padding: 4px 6px; border: 1px solid #d1d5db; border-radius: 3px; font-size: 12px; text-align: right; }
+.plg-currency-input span { font-size: 11px; color: #9ca3af; }
+
+/* ID Preview */
+.plg-id-preview { display: flex; flex-direction: column; gap: 4px; }
+.plg-id-note { font-size: 11px; color: #6b7280; font-style: italic; }
+
+/* Note text */
+.plg-note { font-size: 11px; color: #e53e3e; font-style: italic; line-height: 1.5; margin-top: 8px; padding: 10px; background: #fef3f2; border: 1px solid #fecaca; border-radius: 4px; }
+
+/* Section header with buttons */
+.plg-section-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.plg-btn-add-sm { background: #fff; border: 1px solid #3b82f6; color: #3b82f6; padding: 3px 10px; border-radius: 3px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.plg-btn-add-sm:hover { background: #eff6ff; }
+.plg-btn-ambil { background: #fff; border: 1px solid #d0d0d0; padding: 3px 10px; border-radius: 3px; font-size: 12px; cursor: pointer; }
+.plg-btn-remove { border: none; background: transparent; color: #e53e3e; font-size: 14px; cursor: pointer; padding: 2px 6px; border-radius: 3px; }
+.plg-btn-remove:hover { background: #fee2e2; }
+
+/* Inner tables (kontak, alamat, saldo) */
+.plg-inner-tbl { width: 100%; border-collapse: collapse; }
+.plg-inner-tbl th { background: #6b7280; color: #fff; padding: 6px 10px; font-size: 11px; font-weight: 600; text-align: left; }
+.plg-inner-tbl td { padding: 4px 6px; border-bottom: 1px solid #f0f0f0; }
+.plg-inner-tbl td input { width: 100%; padding: 4px 6px; border: 1px solid #e5e7eb; border-radius: 3px; font-size: 12px; outline: none; box-sizing: border-box; }
+.plg-inner-tbl td input:focus { border-color: #5b8af5; }
+
+/* Right sidebar (save + attach buttons) */
+.plg-form-sidebar-right { position: absolute; right: 0; top: 40px; display: flex; flex-direction: column; gap: 8px; padding: 8px; }
+.plg-btn-save { width: 48px; height: 48px; background: #e0e0e0; border: 1px solid #ccc; border-radius: 4px; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .15s; }
+.plg-btn-save:hover { background: #d0d0d0; }
+.plg-btn-save:disabled { opacity: .5; cursor: not-allowed; }
+.plg-btn-attach { width: 48px; height: 40px; background: #60a5fa; border: none; border-radius: 4px; font-size: 14px; color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .15s; }
+.plg-btn-attach:hover { background: #3b82f6; }

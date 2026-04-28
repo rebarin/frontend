@@ -1,0 +1,43 @@
+/* ========================================
+   DASHBOARD LAYOUT (Admin pages)
+   ✅ Zoom 125%
+======================================== */
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #edf1f7;
+  zoom: 1.25;
+}
+
+.dashboard-main {
+  flex: 1;
+  margin-left: 240px; /* sidebar width */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* BREADCRUMB */
+.page-breadcrumb {
+  padding: 24px 32px 0;
+}
+
+.breadcrumb-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a2236;
+  margin: 0;
+}
+
+.breadcrumb-subtitle {
+  font-size: 13px;
+  color: #7a8599;
+  margin: 2px 0 0;
+}
+
+/* CONTENT */
+.dashboard-content {
+  flex: 1;
+  padding: 24px 32px 32px;
+}

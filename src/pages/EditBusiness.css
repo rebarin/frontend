@@ -1,0 +1,148 @@
+/* ========================================
+   EDIT BUSINESS PAGE
+======================================== */
+
+.edit-biz-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.edit-biz-card {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 48px 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* ========================================
+   LOGO CIRCLE
+======================================== */
+
+.edit-biz-logo-area {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.edit-biz-logo-circle {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+.edit-biz-logo-label {
+  display: flex;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  background: #1a2236;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  border: 3px solid #2a3550;
+}
+
+.edit-biz-logo-label:hover {
+  border-color: #5b8af5;
+  transform: scale(1.02);
+}
+
+.edit-biz-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 12px;
+}
+
+.edit-biz-logo-placeholder {
+  color: #7a8599;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* REMOVE BUTTON (X circle) */
+.edit-biz-logo-remove {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: #ef4444;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.4);
+  transition: all 0.2s ease;
+}
+
+.edit-biz-logo-remove:hover {
+  background: #dc2626;
+  transform: scale(1.1);
+}
+
+/* ========================================
+   INPUT
+======================================== */
+
+.edit-biz-input-group {
+  margin-bottom: 20px;
+}
+
+.edit-biz-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #dde2ea;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #1a2236;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.edit-biz-input:focus {
+  border-color: #5b8af5;
+  box-shadow: 0 0 0 3px rgba(91, 138, 245, 0.12);
+}
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+.edit-biz-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  cursor: not-allowed;
+  transition: all 0.3s ease;
+
+  /* DEFAULT: abu-abu (no changes) */
+  background: #c8ced8;
+}
+
+/* ACTIVE: merah (ada perubahan) */
+.edit-biz-submit.active {
+  background: #ef4444;
+  cursor: pointer;
+}
+
+.edit-biz-submit.active:hover {
+  background: #dc2626;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.3);
+}

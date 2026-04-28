@@ -1,0 +1,95 @@
+/* ========================================
+   TAB BAR
+======================================== */
+
+.tab-bar {
+  background: #f0f0f0;
+  border-bottom: 1px solid #ddd;
+  min-height: 34px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.tab-bar-scroll {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  flex: 1;
+}
+
+.tab-bar-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* TAB ITEM */
+.tab-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #555;
+  background: #e4e4e4;
+  border: 1px solid #d0d0d0;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: all 0.12s ease;
+  min-width: 0;
+  max-width: 180px;
+  margin-right: -1px;
+  position: relative;
+}
+
+.tab-item:hover {
+  background: #eaeaea;
+}
+
+.tab-item.active {
+  background: #ffffff;
+  color: #1a2236;
+  font-weight: 600;
+  border-color: #ccc;
+  z-index: 1;
+}
+
+/* Dashboard tab (pink) */
+.tab-item:first-child {
+  background: #e8e8e8;
+}
+
+.tab-item:first-child.active {
+  background: #ffffff;
+}
+
+/* Active tab with accent color for non-dashboard */
+.tab-item.active:not(:first-child) {
+  border-top: 2px solid #e91e63;
+}
+
+.tab-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tab-close {
+  border: none;
+  background: transparent;
+  color: #999;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 0 2px;
+  line-height: 1;
+  border-radius: 3px;
+  flex-shrink: 0;
+  transition: all 0.12s ease;
+}
+
+.tab-close:hover {
+  background: #ff4444;
+  color: #fff;
+}

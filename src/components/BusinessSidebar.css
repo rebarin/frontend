@@ -1,0 +1,194 @@
+/* ========================================
+   FLYOUT SIDEBAR WRAPPER
+======================================== */
+
+.flyout-sidebar-wrapper {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  z-index: 100;
+}
+
+/* ========================================
+   ICON BAR (left strip)
+======================================== */
+
+.flyout-icon-bar {
+  width: 48px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1e3a5f 0%, #1a2d4a 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 0;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.flyout-icon-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 0;
+  cursor: pointer;
+  position: relative;
+  border-left: 3px solid transparent;
+  transition: all 0.15s ease;
+}
+
+.flyout-icon-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.flyout-icon-item.active {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.flyout-icon {
+  font-size: 20px;
+  filter: grayscale(0.2);
+}
+
+/* ========================================
+   ✅ TOOLTIP FIXED — muncul di kanan sidebar,
+   di atas flyout panel (z-index tinggi)
+======================================== */
+
+.flyout-tooltip-fixed {
+  position: fixed;
+  left: 56px;
+  transform: translateY(-50%);
+  background: #1a2236;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 99999;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  animation: tooltipFadeIn 0.12s ease;
+}
+
+.flyout-tooltip-fixed::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 5px solid transparent;
+  border-right-color: #1a2236;
+}
+
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50%) translateX(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+}
+
+/* ========================================
+   FLYOUT PANEL (slide-out)
+======================================== */
+
+.flyout-panel {
+  width: 380px;
+  min-height: 100vh;
+  background: #ffffff;
+  box-shadow: 6px 0 24px rgba(0, 0, 0, 0.12);
+  padding: 24px 20px;
+  overflow-y: auto;
+  animation: flyoutSlideIn 0.2s ease;
+}
+
+@keyframes flyoutSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.flyout-panel-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a2236;
+  margin: 0 0 10px;
+}
+
+.flyout-panel-divider {
+  height: 3px;
+  border-radius: 2px;
+  margin-bottom: 18px;
+}
+
+/* ========================================
+   FLYOUT GRID (module items)
+======================================== */
+
+.flyout-panel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.flyout-panel-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 6px;
+  border-radius: 10px;
+  border: 1.5px solid;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  min-height: 88px;
+}
+
+.flyout-panel-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.flyout-item-icon {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.flyout-item-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #333;
+  line-height: 1.25;
+}
+
+/* ========================================
+   SCROLLBAR
+======================================== */
+
+.flyout-icon-bar::-webkit-scrollbar,
+.flyout-panel::-webkit-scrollbar {
+  width: 3px;
+}
+
+.flyout-icon-bar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+
+.flyout-panel::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 3px;
+}

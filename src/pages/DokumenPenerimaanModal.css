@@ -1,0 +1,455 @@
+/* ============================================================
+   DokumenPenerimaanModal.css — prefix: dpnr-
+   ============================================================ */
+
+/* ---- Overlay ---- */
+.dpnr-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: dpnr-fade-in 0.15s ease;
+}
+
+@keyframes dpnr-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ---- Modal box ---- */
+.dpnr-modal {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.22);
+  width: 480px;
+  max-width: 95vw;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: dpnr-slide-in 0.18s ease;
+}
+
+@keyframes dpnr-slide-in {
+  from { transform: translateY(-20px); opacity: 0; }
+  to   { transform: translateY(0);     opacity: 1; }
+}
+
+/* ---- Header ---- */
+.dpnr-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: #1a365d;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.dpnr-header-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.dpnr-header-close {
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.dpnr-header-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ---- Upload area ---- */
+.dpnr-upload-area {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.dpnr-nama-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dpnr-nama-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #718096;
+}
+
+.dpnr-nama-input {
+  padding: 7px 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.dpnr-nama-input:focus {
+  border-color: #38a169;
+  box-shadow: 0 0 0 2px rgba(56, 161, 105, 0.15);
+}
+
+.dpnr-nama-input:disabled {
+  background: #f7fafc;
+  color: #a0aec0;
+}
+
+/* ---- Upload button ---- */
+.dpnr-upload-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border: 2px dashed #38a169;
+  border-radius: 7px;
+  background: transparent;
+  color: #276749;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  width: 100%;
+}
+
+.dpnr-upload-btn:hover:not(:disabled) {
+  background: #f0fff4;
+  border-style: solid;
+}
+
+.dpnr-upload-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---- Divider ---- */
+.dpnr-divider {
+  height: 1px;
+  background: #e2e8f0;
+  flex-shrink: 0;
+}
+
+/* ---- File list ---- */
+.dpnr-file-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+  min-height: 80px;
+}
+
+.dpnr-list-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+  color: #a0aec0;
+  font-size: 13px;
+}
+
+.dpnr-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 32px;
+  color: #a0aec0;
+}
+
+.dpnr-empty-icon {
+  font-size: 32px;
+}
+
+.dpnr-empty-text {
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* ---- File row ---- */
+.dpnr-file-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  transition: background 0.1s;
+}
+
+.dpnr-file-row:hover {
+  background: #f7fafc;
+}
+
+.dpnr-file-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+  width: 28px;
+  text-align: center;
+}
+
+.dpnr-file-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dpnr-file-name {
+  font-size: 13px;
+  color: #2b6cb0;
+  text-decoration: underline;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.15s;
+}
+
+.dpnr-file-name:hover {
+  color: #1a4a8a;
+}
+
+.dpnr-file-desc {
+  font-size: 11px;
+  color: #718096;
+  font-style: italic;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dpnr-file-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dpnr-file-size {
+  font-size: 11px;
+  color: #a0aec0;
+}
+
+.dpnr-file-date {
+  font-size: 11px;
+  color: #a0aec0;
+}
+
+/* ---- File action buttons ---- */
+.dpnr-file-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.dpnr-file-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 5px 7px;
+  border-radius: 5px;
+  font-size: 15px;
+  transition: background 0.15s;
+  line-height: 1;
+}
+
+.dpnr-file-btn--dl:hover  { background: #ebf8ff; }
+.dpnr-file-btn--del:hover { background: #fff5f5; }
+
+/* ---- Spinners ---- */
+.dpnr-spinner {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  border: 2.5px solid #e2e8f0;
+  border-top-color: #38a169;
+  border-radius: 50%;
+  animation: dpnr-spin 0.7s linear infinite;
+}
+
+.dpnr-spinner-sm {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: #276749;
+  border-radius: 50%;
+  animation: dpnr-spin 0.7s linear infinite;
+  vertical-align: middle;
+}
+
+@keyframes dpnr-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   FILE PREVIEW MODAL
+   ============================================================ */
+
+.dpnr-preview-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.88);
+  z-index: 4000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: dpnr-fade-in 0.15s ease;
+}
+
+.dpnr-preview-modal {
+  width: 85vw;
+  height: 85vh;
+  background: #1a202c;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.5);
+  animation: dpnr-slide-in 0.18s ease;
+}
+
+/* ---- Preview header ---- */
+.dpnr-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #2d3748;
+  border-bottom: 1px solid #4a5568;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+.dpnr-preview-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.dpnr-preview-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.dpnr-preview-filename {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e2e8f0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dpnr-preview-filemeta {
+  font-size: 11px;
+  color: #718096;
+  margin-top: 1px;
+}
+
+.dpnr-preview-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.dpnr-preview-dl-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  background: #38a169;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.dpnr-preview-dl-btn:hover { background: #2f855a; }
+
+.dpnr-preview-close {
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: #e2e8f0;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.dpnr-preview-close:hover { background: rgba(255,255,255,0.22); }
+
+/* ---- Preview content ---- */
+.dpnr-preview-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #1a202c;
+  padding: 12px;
+}
+
+.dpnr-preview-loading,
+.dpnr-preview-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #a0aec0;
+  font-size: 14px;
+}
+
+.dpnr-preview-error-icon {
+  font-size: 40px;
+}
+
+.dpnr-preview-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.5);
+}
+
+.dpnr-preview-pdf {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 4px;
+}

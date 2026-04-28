@@ -1,0 +1,69 @@
+{
+  "title": "Sign In",
+  "subtitle": "Welcome back",
+
+  "identity": "Email or Phone Number",
+  "password": "Password",
+  "login": "Login",
+  "forgot": "Forgot Password?",
+
+  "admin": {
+    "title": "Admin Page",
+    "loginLabel": "Login",
+    "addUser": "Add New User",
+    "addBusiness": "Add New Business",
+    "accountManage": "Manage User Accounts",
+    "accountTitle": "User Account Management",
+    "edit": "Edit",
+    "delete": "Delete",
+    "resetPassword": "Reset Password",
+    "confirmDelete": "Are you sure you want to deactivate this user?",
+    "deleteSuccess": "User successfully deactivated",
+    "deleteFailed": "Failed to delete user",
+    "empty": "No user data",
+    "table": {
+      "name": "Name",
+      "username": "Username",
+      "email": "Email",
+      "role": "Role",
+      "access": "Access",
+      "action": "Action"
+    }
+  },
+
+  "manage": {
+    "title": "Management Page",
+    "loginLabel": "Login",
+    "noBusiness": "No business available"
+  },
+
+  "user": {
+    "addTitle": "Add User",
+    "editTitle": "Edit User",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "role": "Role",
+    "access": "Business Access",
+    "selectBusiness": "Select Business",
+    "created": "User created successfully",
+    "updated": "User updated successfully",
+    "notFound": "User not found"
+  },
+
+  "common": {
+    "logout": "Logout",
+    "loading": "Loading...",
+    "back": "Back",
+    "create": "Create",
+    "update": "Update",
+    "failed": "Failed"
+  },
+
+  "validation": {
+    "identity": "Email or phone number is required",
+    "password": "Password is required"
+  }
+}

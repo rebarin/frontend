@@ -1,0 +1,327 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+  background: #f8fafc;
+}
+
+/* =============================
+   WRAPPER (LEFT IMAGE + RIGHT FORM)
+============================= */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  background: #f8fafc;
+}
+
+/* =============================
+   LEFT SIDE (IMAGE)
+============================= */
+.login-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.login-left img {
+  width: 80%;
+  max-width: 520px;
+  height: auto;
+}
+
+/* =============================
+   RIGHT SIDE (FORM)
+============================= */
+.login-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =============================
+   LOGIN CARD
+============================= */
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+/* =============================
+   LANGUAGE SELECT
+============================= */
+.language {
+  text-align: right;
+  margin-bottom: 24px;
+}
+
+.language select {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* =============================
+   TITLES
+============================= */
+.login-card h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+/* =============================
+   FORM FIELDS
+============================= */
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #ec407a;
+}
+
+/* =============================
+   PASSWORD
+============================= */
+.password-wrapper {
+  position: relative;
+}
+
+.toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* =============================
+   ERROR & INFO
+============================= */
+.error {
+  font-size: 12px;
+  color: #ef4444;
+  margin-top: 4px;
+  display: block;
+}
+
+.api-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  animation: fadeIn 0.3s ease-in;
+}
+
+/* =============================
+   FORGOT
+============================= */
+.forgot {
+  text-align: right;
+  margin-bottom: 16px;
+}
+
+.forgot a {
+  font-size: 14px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+/* =============================
+   BUTTON
+============================= */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ec407a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+/* =============================
+   RESPONSIVE (MOBILE)
+============================= */
+@media (max-width: 900px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+
+  .login-left {
+    display: none;
+  }
+
+  .login-right {
+    min-height: 100vh;
+  }
+}
+
+input[type="checkbox"] {
+  accent-color: #ec407a;
+  cursor: pointer;
+}
+
+/* =====================================
+   CENTERED FORGOT PASSWORD MODAL
+===================================== */
+
+.forgot-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeInOverlay 0.3s ease;
+}
+
+.forgot-modal {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 36px;
+  border-radius: 16px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.2);
+  position: relative;
+  animation: fadeSlideUp 0.35s ease;
+}
+
+.forgot-modal h2 {
+  margin-bottom: 12px;
+}
+
+.forgot-modal p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.forgot-modal input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 14px;
+  transition: all 0.25s ease;
+}
+
+.forgot-submit {
+  width: 100%;
+  padding: 12px;
+  background: #ec407a;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.forgot-submit:hover {
+  background: #d6336c;
+}
+
+.forgot-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* =====================================
+   ERROR MESSAGE (MERAH PREMIUM)
+===================================== */
+
+.forgot-error-message {
+  margin-top: 6px;
+  margin-bottom: 12px;
+  color: #ef4444 !important;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  animation: fadeInError 0.25s ease;
+}
+
+@keyframes fadeInError {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   SHAKE ANIMATION
+===================================== */
+
+.shake {
+  animation: shakeX 0.4s ease;
+}
+
+@keyframes shakeX {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+  100% { transform: translateX(0); }
+}
+
+/* =====================================
+   ERROR INPUT GLOW EFFECT
+===================================== */
+
+.input-error {
+  border: 1.5px solid #ef4444 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+}

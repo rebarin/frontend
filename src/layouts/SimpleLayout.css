@@ -1,0 +1,29 @@
+/* ========================================
+   SIMPLE LAYOUT (no sidebar)
+======================================== */
+
+.simple-layout {
+  min-height: 100vh;
+  background: #edf1f7;
+}
+
+.simple-breadcrumb {
+  padding: 24px 32px 0;
+}
+
+.simple-breadcrumb-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a2236;
+  margin: 0;
+}
+
+.simple-breadcrumb-subtitle {
+  font-size: 13px;
+  color: #7a8599;
+  margin: 2px 0 0;
+}
+
+.simple-content {
+  padding: 24px 32px 32px;
+}

@@ -1,0 +1,309 @@
+/* ========================================
+   PREFERENSI LAYOUT
+======================================== */
+
+.pref-layout {
+  display: flex;
+  min-height: calc(100vh - 80px);
+  position: relative;
+}
+
+/* SIDEBAR */
+.pref-sidebar {
+  width: 130px;
+  background: #f0f0f0;
+  border-right: 1px solid #ddd;
+  flex-shrink: 0;
+}
+
+.pref-sidebar-item {
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #e5e5e5;
+  text-align: right;
+  transition: all 0.12s ease;
+}
+
+.pref-sidebar-item:hover {
+  background: #e8e8e8;
+}
+
+.pref-sidebar-item.active {
+  background: #fff;
+  color: #1a2236;
+  font-weight: 600;
+  border-left-color: #e91e63;
+}
+
+.pref-sidebar-item.accent.active {
+  border-left-color: #f59e0b;
+}
+
+/* CONTENT */
+.pref-content {
+  flex: 1;
+  padding: 16px 24px;
+  overflow-y: auto;
+}
+
+/* FOOTER (Simpan) */
+.pref-footer {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 48px;
+  height: 48px;
+  background: #f8f8f8;
+  border-top: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 0 20px;
+  z-index: 10;
+}
+
+.pref-help-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: #ef4444;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.pref-save-btn {
+  background: #f59e0b;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.pref-save-btn:hover {
+  background: #d97706;
+}
+
+/* ========================================
+   TABS (sub-tabs within sections)
+======================================== */
+
+.pref-tabs {
+  display: flex;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 16px;
+}
+
+.pref-tab {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: all 0.12s ease;
+}
+
+.pref-tab:hover {
+  color: #333;
+}
+
+.pref-tab.active {
+  color: #1a2236;
+  font-weight: 600;
+  border-bottom-color: #1a2236;
+}
+
+/* ========================================
+   FORM STYLES
+======================================== */
+
+.pref-form {
+  max-width: 700px;
+}
+
+.pref-form-row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  gap: 12px;
+}
+
+.pref-form-label {
+  width: 150px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+  padding-top: 8px;
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.pref-form-field {
+  flex: 1;
+}
+
+.pref-form-field input,
+.pref-form-field select,
+.pref-form-field textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 13px;
+  color: #333;
+}
+
+.pref-form-field textarea {
+  resize: vertical;
+}
+
+.pref-form-field input:focus,
+.pref-form-field select:focus,
+.pref-form-field textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.pref-form-row-inline {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+  margin-left: 162px;
+}
+
+.pref-form-row-inline input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 13px;
+}
+
+/* ========================================
+   SECTION TITLES
+======================================== */
+
+.pref-section-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.pref-section-title.blue {
+  color: #2563eb;
+}
+
+/* COLUMNS */
+.pref-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+/* ========================================
+   CHECKBOX / RADIO ITEMS
+======================================== */
+
+.pref-check-item,
+.pref-radio-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+}
+
+.pref-check-item input,
+.pref-radio-item input {
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.pref-link {
+  color: #3b82f6;
+  font-size: 12px;
+  font-style: italic;
+}
+
+/* WARNING BOX */
+.pref-warning {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.pref-bold-text {
+  font-weight: 600;
+  font-size: 13px;
+  margin: 10px 0 4px;
+  color: #1a2236;
+}
+
+/* SETTING ROW with description */
+.pref-setting-row {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0f3f7;
+}
+
+.pref-desc {
+  font-size: 12px;
+  color: #7a8599;
+  margin: 2px 0 6px 24px;
+  line-height: 1.5;
+}
+
+.pref-inline-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 0 24px;
+  font-size: 13px;
+  color: #333;
+}
+
+.pref-inline-input input {
+  padding: 4px 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Section-level save button */
+.pref-section-save-btn {
+  background: #f59e0b;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.pref-section-save-btn:hover {
+  background: #d97706;
+}
